@@ -1,0 +1,1959 @@
+openapi: 3.0.3
+info:
+  title: "SA Portal Tracking API"
+  version: 1.0.0
+  description: "Generated from the current Go route registrations. Source: routes/routes.go."
+servers:
+  - url: http://localhost:8003
+paths:
+  /api/v1/beat-tasks/{id}:
+    delete:
+      operationId: delete_api_v1_beat_tasks_id
+      summary: "DELETE /api/v1/beat-tasks/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/checklist/{itemID}:
+    delete:
+      operationId: delete_api_v1_beat_tasks_id_checklist_itemid
+      summary: "DELETE /api/v1/beat-tasks/{id}/checklist/{itemID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: itemID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}:
+    delete:
+      operationId: delete_api_v1_collaboration_spaces_id
+      summary: "DELETE /api/v1/collaboration-spaces/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/members/{userID}:
+    delete:
+      operationId: delete_api_v1_collaboration_spaces_id_members_userid
+      summary: "DELETE /api/v1/collaboration-spaces/{id}/members/{userID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: userID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}:
+    delete:
+      operationId: delete_api_v1_collaboration_spaces_id_notes_noteid
+      summary: "DELETE /api/v1/collaboration-spaces/{id}/notes/{noteID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/tasks/{taskID}:
+    delete:
+      operationId: delete_api_v1_collaboration_spaces_id_tasks_taskid
+      summary: "DELETE /api/v1/collaboration-spaces/{id}/tasks/{taskID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: taskID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/attendance:
+    get:
+      operationId: get_api_v1_attendance
+      summary: "GET /api/v1/attendance"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/attendance/pending:
+    get:
+      operationId: get_api_v1_attendance_pending
+      summary: "GET /api/v1/attendance/pending"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-plans:
+    get:
+      operationId: get_api_v1_beat_plans
+      summary: "GET /api/v1/beat-plans"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-plans/pending:
+    get:
+      operationId: get_api_v1_beat_plans_pending
+      summary: "GET /api/v1/beat-plans/pending"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks:
+    get:
+      operationId: get_api_v1_beat_tasks
+      summary: "GET /api/v1/beat-tasks"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}:
+    get:
+      operationId: get_api_v1_beat_tasks_id
+      summary: "GET /api/v1/beat-tasks/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/attachments/{attachmentID}:
+    get:
+      operationId: get_api_v1_beat_tasks_id_attachments_attachmentid
+      summary: "GET /api/v1/beat-tasks/{id}/attachments/{attachmentID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: attachmentID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces:
+    get:
+      operationId: get_api_v1_collaboration_spaces
+      summary: "GET /api/v1/collaboration-spaces"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}:
+    get:
+      operationId: get_api_v1_collaboration_spaces_id
+      summary: "GET /api/v1/collaboration-spaces/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes:
+    get:
+      operationId: get_api_v1_collaboration_spaces_id_notes
+      summary: "GET /api/v1/collaboration-spaces/{id}/notes"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}:
+    get:
+      operationId: get_api_v1_collaboration_spaces_id_notes_noteid
+      summary: "GET /api/v1/collaboration-spaces/{id}/notes/{noteID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}/versions:
+    get:
+      operationId: get_api_v1_collaboration_spaces_id_notes_noteid_versions
+      summary: "GET /api/v1/collaboration-spaces/{id}/notes/{noteID}/versions"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/daily-logs/today:
+    get:
+      operationId: get_api_v1_daily_logs_today
+      summary: "GET /api/v1/daily-logs/today"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits:
+    get:
+      operationId: get_api_v1_visits
+      summary: "GET /api/v1/visits"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}:
+    get:
+      operationId: get_api_v1_visits_id
+      summary: "GET /api/v1/visits/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/comments:
+    get:
+      operationId: get_api_v1_visits_id_comments
+      summary: "GET /api/v1/visits/{id}/comments"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /healthz:
+    get:
+      operationId: get_healthz
+      summary: "GET /healthz"
+      tags: ["tracking"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /openapi.yaml:
+    get:
+      operationId: get_openapi_yaml
+      summary: "GET /openapi.yaml"
+      tags: ["tracking"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}:
+    patch:
+      operationId: patch_api_v1_beat_tasks_id
+      summary: "PATCH /api/v1/beat-tasks/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/checklist/{itemID}:
+    patch:
+      operationId: patch_api_v1_beat_tasks_id_checklist_itemid
+      summary: "PATCH /api/v1/beat-tasks/{id}/checklist/{itemID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: itemID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}:
+    patch:
+      operationId: patch_api_v1_collaboration_spaces_id
+      summary: "PATCH /api/v1/collaboration-spaces/{id}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}:
+    patch:
+      operationId: patch_api_v1_collaboration_spaces_id_notes_noteid
+      summary: "PATCH /api/v1/collaboration-spaces/{id}/notes/{noteID}"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/complete:
+    patch:
+      operationId: patch_api_v1_visits_id_complete
+      summary: "PATCH /api/v1/visits/{id}/complete"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-plans:
+    post:
+      operationId: post_api_v1_beat_plans
+      summary: "POST /api/v1/beat-plans"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-plans/{id}/decision:
+    post:
+      operationId: post_api_v1_beat_plans_id_decision
+      summary: "POST /api/v1/beat-plans/{id}/decision"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-plans/{id}/submit:
+    post:
+      operationId: post_api_v1_beat_plans_id_submit
+      summary: "POST /api/v1/beat-plans/{id}/submit"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks:
+    post:
+      operationId: post_api_v1_beat_tasks
+      summary: "POST /api/v1/beat-tasks"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/attachments/link:
+    post:
+      operationId: post_api_v1_beat_tasks_id_attachments_link
+      summary: "POST /api/v1/beat-tasks/{id}/attachments/link"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/attachments/upload:
+    post:
+      operationId: post_api_v1_beat_tasks_id_attachments_upload
+      summary: "POST /api/v1/beat-tasks/{id}/attachments/upload"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/checklist:
+    post:
+      operationId: post_api_v1_beat_tasks_id_checklist
+      summary: "POST /api/v1/beat-tasks/{id}/checklist"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/comments:
+    post:
+      operationId: post_api_v1_beat_tasks_id_comments
+      summary: "POST /api/v1/beat-tasks/{id}/comments"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/nudge:
+    post:
+      operationId: post_api_v1_beat_tasks_id_nudge
+      summary: "POST /api/v1/beat-tasks/{id}/nudge"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/reactions:
+    post:
+      operationId: post_api_v1_beat_tasks_id_reactions
+      summary: "POST /api/v1/beat-tasks/{id}/reactions"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/beat-tasks/{id}/status:
+    post:
+      operationId: post_api_v1_beat_tasks_id_status
+      summary: "POST /api/v1/beat-tasks/{id}/status"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces:
+    post:
+      operationId: post_api_v1_collaboration_spaces
+      summary: "POST /api/v1/collaboration-spaces"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/members:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_members
+      summary: "POST /api/v1/collaboration-spaces/{id}/members"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_notes
+      summary: "POST /api/v1/collaboration-spaces/{id}/notes"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}/restore:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_notes_noteid_restore
+      summary: "POST /api/v1/collaboration-spaces/{id}/notes/{noteID}/restore"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/notes/{noteID}/status:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_notes_noteid_status
+      summary: "POST /api/v1/collaboration-spaces/{id}/notes/{noteID}/status"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: noteID
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/restore:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_restore
+      summary: "POST /api/v1/collaboration-spaces/{id}/restore"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/status:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_status
+      summary: "POST /api/v1/collaboration-spaces/{id}/status"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/collaboration-spaces/{id}/tasks:
+    post:
+      operationId: post_api_v1_collaboration_spaces_id_tasks
+      summary: "POST /api/v1/collaboration-spaces/{id}/tasks"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/daily-logs/check-in:
+    post:
+      operationId: post_api_v1_daily_logs_check_in
+      summary: "POST /api/v1/daily-logs/check-in"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/daily-logs/check-out:
+    post:
+      operationId: post_api_v1_daily_logs_check_out
+      summary: "POST /api/v1/daily-logs/check-out"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/daily-logs/{id}/hr-decision:
+    post:
+      operationId: post_api_v1_daily_logs_id_hr_decision
+      summary: "POST /api/v1/daily-logs/{id}/hr-decision"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/daily-logs/{id}/lead-decision:
+    post:
+      operationId: post_api_v1_daily_logs_id_lead_decision
+      summary: "POST /api/v1/daily-logs/{id}/lead-decision"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits:
+    post:
+      operationId: post_api_v1_visits
+      summary: "POST /api/v1/visits"
+      tags: ["tracking"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/approve:
+    post:
+      operationId: post_api_v1_visits_id_approve
+      summary: "POST /api/v1/visits/{id}/approve"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/arrive:
+    post:
+      operationId: post_api_v1_visits_id_arrive
+      summary: "POST /api/v1/visits/{id}/arrive"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/comments:
+    post:
+      operationId: post_api_v1_visits_id_comments
+      summary: "POST /api/v1/visits/{id}/comments"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/pings:
+    post:
+      operationId: post_api_v1_visits_id_pings
+      summary: "POST /api/v1/visits/{id}/pings"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/visits/{id}/reject:
+    post:
+      operationId: post_api_v1_visits_id_reject
+      summary: "POST /api/v1/visits/{id}/reject"
+      tags: ["tracking"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: sap_access
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: {type: string}
+            message: {type: string}
